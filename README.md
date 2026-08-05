@@ -1,4 +1,4 @@
-# Images Folder to PDF (GUI)
+# PDF TOOLS (GUI)
 
 A simple, lightweight desktop application built with Python and Tkinter for working with PDF files and images.
 
