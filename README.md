@@ -74,7 +74,7 @@ pip install -r requirements.txt
 Clone the repository:
 
 ```bash
-git clone [https://github.com/gonekoushik226-gif/Images-to-PDF-GUI.git]
+git clone https://github.com/gonekoushik226-gif/Images-to-PDF-GUI.git
 ```
 
 Move into the project folder:
